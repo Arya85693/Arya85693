@@ -2,7 +2,7 @@
 <h3 align="center">Computer Engineering &amp; Computer Science &nbsp;|&nbsp; Northeastern University</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=F5A524&center=true&vCenter=true&width=640&lines=Software+engineering+for+sports+and+data;Machine+learning+%2B+quantitative+research;Seeking+a+Spring+2027+co-op+or+Summer+2027+internship" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=F5A524&center=true&vCenter=true&width=640&lines=Software+engineering+for+sports+and+data;Machine+learning+%2B+quantitative+research;Seeking+Summer+2027+and+Fall+2027+internships+%2F+co-ops" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ I study Computer Engineering and Computer Science at Northeastern. Most of what 
 | 📚 **Coursework** | Algorithms and Data · Introduction to Databases · Computer Systems · Analysis of Random Phenomena |
 | 🧠 **Focus** | Sports analytics · Machine learning · Quantitative research · Full-stack development |
 | 📍 **Based in** | Boston, MA |
-| 🔎 **Looking for** | Spring 2027 co-op or Summer 2027 internship |
+| 🔎 **Looking for** | Summer 2027 internship · Fall 2027 internship or co-op |
 
 ---
 
