@@ -25,12 +25,14 @@
 
 ## About Me
 
-I study Computer Engineering and Computer Science at Northeastern. Most of what I build sits where **sports and data** meet: I take raw match data, turn it into statistical models, test those models honestly against later data and against betting markets, and put the results on live websites that update without manual work.
+I study Computer Engineering and Computer Science at Northeastern. Most of what I build sits where **sports and data** meet: I take raw match data, turn it into statistical models, test those models honestly against later data and against betting markets, and put the results on live websites that update without manual work. I'm also President of Northeastern's Sports Analytics Club.
 
 | | |
 |:--|:--|
 | 🎓 **School** | Northeastern University · B.S. Computer Engineering & Computer Science · May 2028 |
-| 🏅 **Honors** | GPA 3.81 / 4.00 · Dean's List · Eta Kappa Nu |
+| 🌍 **Global Scholars** | Freshman year in Oakland and London (2024–25) |
+| 🏅 **Honors** | GPA 3.83 / 4.00 · Dean's List (Fall 2025, Spring 2026) · Eta Kappa Nu (inducted March 2026) |
+| 📚 **Coursework** | Algorithms and Data · Introduction to Databases · Computer Systems · Analysis of Random Phenomena |
 | 🧠 **Focus** | Sports analytics · Machine learning · Quantitative research · Full-stack development |
 | 📍 **Based in** | Boston, MA |
 | 🔎 **Looking for** | Spring 2027 co-op or Summer 2027 internship |
@@ -38,6 +40,35 @@ I study Computer Engineering and Computer Science at Northeastern. Most of what 
 ---
 
 ## Featured Projects
+
+### ⚽ [Pitchside GM](https://www.pitchsidegm.com)
+
+> **A soccer management game that runs in your browser, built on real data.** Take charge of a real club, with player ratings calculated from real match statistics and a match engine whose on-ball decisions come from models trained on real matches.
+
+**[Live site](https://www.pitchsidegm.com) · [Code](https://github.com/Arya85693/pitchsidegm)**
+
+| Result | |
+|:--|:--|
+| **21 leagues · 364 clubs** | a real football world, with contracts, values, injuries and this season's fixtures |
+| **~10,300** | real players rated from their statistics, refreshed weekly by GitHub Actions |
+| **~1.9M decisions · ~161K passes** | used to train the models that choose what a player on the ball does and who he passes to |
+
+| Component | Detail |
+|:--|:--|
+| Simulator | Seeded match engine in TypeScript and React, run in Web Workers so the browser stays responsive |
+| Learned decisions | Logistic regression models (scikit-learn) for action and pass-target choice, tested on matches they never saw |
+| Ratings | Python pipeline turns per-90 statistics into 13 attributes per player, adjusted for possession and position |
+| Career | Seasons, cups, European competitions, transfers, finances, youth academies, and 2D or 3D match viewing |
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Web Workers](https://img.shields.io/badge/Web%20Workers-1F2937?style=flat-square&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<br/>
 
 ### 🎾 [Matchup DNA](https://www.matchupdna.com)
 
@@ -48,7 +79,7 @@ I study Computer Engineering and Computer Science at Northeastern. Most of what 
 | Result | |
 |:--|:--|
 | **361k+** | pro matches in the rating history |
-| **65.9%** | winners picked across 31,791 matches (2021 – Oct 2026), 1.7 pts above always picking the higher-ranked player |
+| **65.9%** | winners picked across 31,791 matches (2021 – Oct 2026), 2.65 pts above always picking the higher-ranked player |
 | **13,846** | matches back-tested against betting-market prices |
 
 | Component | Detail |
@@ -110,9 +141,18 @@ Does a player's record in big matches (semi-finals, finals, late Grand Slam roun
 
 | Role | Company | Dates | What I did |
 |:--|:--|:--|:--|
-| Software Engineering Intern | AdaptSkillAI | Feb – Oct 2026 | Built a learner dashboard, adaptive assessment logic and company registration flows for an adaptive learning platform (Next.js, TypeScript, Zod) |
-| Web Development Intern | [StratEdge Africa](https://strat-edge-africa-website.vercel.app/) | Jan – Aug 2026 | Sole developer: designed, built, deployed and maintained the company's live multi-page Next.js website on Vercel *(source private, client project)* |
+| Software Engineering Intern | AdaptSkillAI | Feb – Oct 2026 | Built a Next.js and React learner dashboard with 6 training scenarios and weekly progress; a TypeScript assessment with 6 dimensions, 4 levels and a 90% pass threshold; and a Zod-validated company signup form |
+| Web Development Intern | [StratEdge Africa](https://strat-edge-africa-website.vercel.app/) | Jan – Aug 2026 | Sole developer: designed, built, deployed and maintained the company's live multi-page website (Next.js, React, Tailwind CSS) on Vercel *(source private, client project)* |
 | Investment Analyst Intern | Weiss Asset Management | Jan – Feb 2022 | Built and presented a simulated $1M portfolio with Monte Carlo and scenario analysis; returned 2–3% above its benchmark |
+
+## Leadership
+
+| Role | Organization | Dates | What I did |
+|:--|:--|:--|:--|
+| President *(formerly Vice President)* | The Sports Analytics Club, Northeastern | Aug 2026 – Present | Run 4 hands-on analytics workshops, lead club operations with 3 executive board members, and organize members into semester-long project groups |
+| Student Programming Board | Northeastern University Oakland | Sep – Dec 2024 | Planned and ran campus events, and used student feedback to improve future programming |
+
+**Certificates:** Machine Learning (Crimson Data Science) · 3D Printing, AI & ML Fundamentals (Singapore International Science Camp) · Generative AI: Game Changers, AI and the Future of Live Sports (IBM SkillsBuild)
 
 ---
 
@@ -132,6 +172,10 @@ Does a player's record in big matches (semi-finals, finals, late Grand Slam roun
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![OCaml](https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 **Data, ML & Research**
 
@@ -141,11 +185,13 @@ Does a player's record in big matches (semi-finals, finals, late Grand Slam roun
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square&logoColor=white)
 ![Statistical Inference](https://img.shields.io/badge/Statistical%20Inference-1F2937?style=flat-square&logoColor=white)
 ![Backtesting](https://img.shields.io/badge/Backtesting-1F2937?style=flat-square&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
 
 **Web & Infrastructure**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
@@ -153,6 +199,16 @@ Does a player's record in big matches (semi-finals, finals, late Grand Slam roun
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Hardware**
+
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-1F2937?style=flat-square&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-1F2937?style=flat-square&logo=autodesk&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion%20360-1F2937?style=flat-square&logo=autodesk&logoColor=white)
+![Circuit Prototyping](https://img.shields.io/badge/Circuit%20Prototyping-1F2937?style=flat-square&logoColor=white)
 
 ---
 
@@ -161,7 +217,7 @@ Does a player's record in big matches (semi-finals, finals, late Grand Slam roun
 <p align="center">
   <img height="165px" src="https://github-readme-stats.vercel.app/api?username=Arya85693&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F5A524&icon_color=F5A524&text_color=C9D1D9&count_private=true&rank_icon=github" alt="GitHub stats" />
   &nbsp;&nbsp;
-  <img height="165px" src="https://quickchart.io/chart?w=420&h=165&bkg=%230D1117&c=%7B%27type%27%3A%27horizontalBar%27%2C%27data%27%3A%7B%27labels%27%3A%5B%27%27%5D%2C%27datasets%27%3A%5B%7B%27label%27%3A%27Python%2063.18%25%27%2C%27data%27%3A%5B63.18%5D%2C%27backgroundColor%27%3A%27%233987e5%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27TypeScript%2033.15%25%27%2C%27data%27%3A%5B33.15%5D%2C%27backgroundColor%27%3A%27%23d95926%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27JavaScript%201.28%25%27%2C%27data%27%3A%5B1.28%5D%2C%27backgroundColor%27%3A%27%23199e70%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27CSS%201.17%25%27%2C%27data%27%3A%5B1.17%5D%2C%27backgroundColor%27%3A%27%23c98500%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27PLpgSQL%200.78%25%27%2C%27data%27%3A%5B0.78%5D%2C%27backgroundColor%27%3A%27%23d55181%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27PowerShell%200.43%25%27%2C%27data%27%3A%5B0.43%5D%2C%27backgroundColor%27%3A%27%230ca30c%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%5D%7D%2C%27options%27%3A%7B%27title%27%3A%7B%27display%27%3Atrue%2C%27text%27%3A%27Most%20Used%20Languages%27%2C%27fontColor%27%3A%27%23F5A524%27%2C%27fontSize%27%3A18%2C%27fontStyle%27%3A%27bold%27%2C%27padding%27%3A14%7D%2C%27legend%27%3A%7B%27position%27%3A%27bottom%27%2C%27labels%27%3A%7B%27fontColor%27%3A%27%23C9D1D9%27%2C%27fontSize%27%3A13%2C%27boxWidth%27%3A12%2C%27usePointStyle%27%3Atrue%2C%27padding%27%3A14%7D%7D%2C%27scales%27%3A%7B%27xAxes%27%3A%5B%7B%27stacked%27%3Atrue%2C%27display%27%3Afalse%2C%27ticks%27%3A%7B%27min%27%3A0%2C%27max%27%3A100%7D%7D%5D%2C%27yAxes%27%3A%5B%7B%27stacked%27%3Atrue%2C%27display%27%3Afalse%2C%27barThickness%27%3A12%7D%5D%7D%2C%27plugins%27%3A%7B%27datalabels%27%3A%7B%27display%27%3Afalse%7D%7D%2C%27layout%27%3A%7B%27padding%27%3A%7B%27left%27%3A20%2C%27right%27%3A20%2C%27top%27%3A6%2C%27bottom%27%3A6%7D%7D%7D%7D" alt="Most used languages: Python 63.18%, TypeScript 33.15%, JavaScript 1.28%, CSS 1.17%, PLpgSQL 0.78%, PowerShell 0.43%" />
+  <img height="165px" src="https://quickchart.io/chart?w=420&h=165&bkg=%230D1117&c=%7B%27type%27%3A%27horizontalBar%27%2C%27data%27%3A%7B%27labels%27%3A%5B%27%27%5D%2C%27datasets%27%3A%5B%7B%27label%27%3A%27TypeScript%2055.94%25%27%2C%27data%27%3A%5B55.94%5D%2C%27backgroundColor%27%3A%27%23d95926%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27Python%2041.34%25%27%2C%27data%27%3A%5B41.34%5D%2C%27backgroundColor%27%3A%27%233987e5%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27CSS%201.32%25%27%2C%27data%27%3A%5B1.32%5D%2C%27backgroundColor%27%3A%27%23c98500%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27JavaScript%200.69%25%27%2C%27data%27%3A%5B0.69%5D%2C%27backgroundColor%27%3A%27%23199e70%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27PLpgSQL%200.36%25%27%2C%27data%27%3A%5B0.36%5D%2C%27backgroundColor%27%3A%27%23d55181%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%2C%7B%27label%27%3A%27Other%200.36%25%27%2C%27data%27%3A%5B0.36%5D%2C%27backgroundColor%27%3A%27%236e7681%27%2C%27borderColor%27%3A%27%230D1117%27%2C%27borderWidth%27%3A1%7D%5D%7D%2C%27options%27%3A%7B%27title%27%3A%7B%27display%27%3Atrue%2C%27text%27%3A%27Most%20Used%20Languages%27%2C%27fontColor%27%3A%27%23F5A524%27%2C%27fontSize%27%3A18%2C%27fontStyle%27%3A%27bold%27%2C%27padding%27%3A14%7D%2C%27legend%27%3A%7B%27position%27%3A%27bottom%27%2C%27labels%27%3A%7B%27fontColor%27%3A%27%23C9D1D9%27%2C%27fontSize%27%3A13%2C%27boxWidth%27%3A12%2C%27usePointStyle%27%3Atrue%2C%27padding%27%3A14%7D%7D%2C%27scales%27%3A%7B%27xAxes%27%3A%5B%7B%27stacked%27%3Atrue%2C%27display%27%3Afalse%2C%27ticks%27%3A%7B%27min%27%3A0%2C%27max%27%3A100%7D%7D%5D%2C%27yAxes%27%3A%5B%7B%27stacked%27%3Atrue%2C%27display%27%3Afalse%2C%27barThickness%27%3A12%7D%5D%7D%2C%27plugins%27%3A%7B%27datalabels%27%3A%7B%27display%27%3Afalse%7D%7D%2C%27layout%27%3A%7B%27padding%27%3A%7B%27left%27%3A20%2C%27right%27%3A20%2C%27top%27%3A6%2C%27bottom%27%3A6%7D%7D%7D%7D" alt="Most used languages: TypeScript 55.94%, Python 41.34%, CSS 1.32%, JavaScript 0.69%, PLpgSQL 0.36%, Other 0.36%" />
 </p>
 
 <p align="center">
